@@ -1,351 +1,222 @@
 <div align="center">
 
-# Hi, I'm Aravindh D. 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Aravindh%20D&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20Information%20Technology%20%7C%20Class%20of%202026&descSize=18&descAlignY=60&animation=fadeIn" alt="Aravindh D - B.Tech Information Technology, Class of 2026" width="100%" />
 
-### IT Graduate • Data Analytics • Python • SQL • IT Support • Frontend Development
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&center=true&vCenter=true&width=650&lines=B.Tech+Information+Technology+Graduate;Data+Analytics+%7C+Python+%7C+SQL;IT+Support+%26+System+Troubleshooting;Building+Projects+%26+Learning+Every+Day" alt="Typing SVG" />
-
-<br>
-
-<a href="https://linkedin.com/in/aravindhd7/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://github.com/Aravindhdit">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=50&lines=Python+%26+Java+developer+in+the+making;SQL+%2B+Power+BI+for+data+analytics;Linux%2C+networking+%26+IT+support+mindset;Open+to+fresher+IT+roles+in+Chennai" alt="Typing animation" />
 </a>
-<a href="mailto:daravindh2005@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Fresher%20IT%20Roles-22c55e?style=for-the-badge" alt="Open to work" />
+<img src="https://img.shields.io/badge/Based%20in-Chennai%2C%20India-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Chennai, India" />
+
+<br/>
+
+<a href="https://linkedin.com/in/aravindhd7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:aravindh7.me@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://aravindhdit.github.io/Aravindh-Portfolio"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=githubpages&logoColor=38bdf8" alt="Portfolio" /></a>
+<img src="https://komarev.com/ghpvc/?username=Aravindhdit&label=Profile+views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+## 👋 Hi, I'm Aravindh
 
-I'm **Aravindh D.**, a **B.Tech Information Technology graduate** passionate about building practical solutions using technology.
+I'm a **B.Tech Information Technology graduate (2026)** from Chennai who likes learning by building. I enjoy turning data into answers with **SQL, Python and Power BI**, writing clean **Java** applications, and getting my hands dirty with **Linux, networking and troubleshooting**. I'd rather ship a working project than read another chapter of theory.
 
-I enjoy working across different areas of IT, including **Data Analytics, Python, SQL, Frontend Development, IT Support, Linux, Networking, and System Troubleshooting**.
+> [!NOTE]
+> **I'm actively looking for entry-level roles** in IT support / system engineering, data analytics, and Python or Java development, in Chennai and across Tamil Nadu. If you're hiring freshers, I'd love to talk.
 
-Rather than limiting myself to only theoretical learning, I focus on developing projects, experimenting with technologies, solving system-level problems, and continuously improving my technical skills.
+```js
+const aravindh = {
+  role:       "B.Tech IT Graduate · Class of 2026",
+  college:    "Panimalar Engineering College, Chennai (Anna University)",
+  record:     "No arrears across the entire degree",
+  location:   "Chennai, Tamil Nadu, India",
+  strongIn:   ["Python", "Java", "SQL", "Power BI", "HTML/CSS/JS"],
+  exploring:  ["Advanced SQL", "Docker", "Linux administration", "AWS basics"],
+  lookingFor: "Entry-level IT, data and software roles",
+  funFact:    "Windows was my first window to the digital world.",
+};
+```
 
-🎯 Currently looking for **entry-level opportunities** where I can learn, contribute, and grow as an IT professional.
+<br/>
 
-## 🪟 A Little More About Me
-
-> **"Windows was my first window to the digital world — from XP to today, it still feels like home."**
-
-My journey with computers started with **Windows XP**, and since then, Windows has always been the operating system I enjoy exploring the most.
-
-From installing operating systems and troubleshooting boot issues to working with networking, virtualization, software configuration, and system administration, my interest in Windows has played a big part in building my passion for IT.
-
-<div align="center">
-
-**Windows XP → Windows 7 → Windows 10 → Windows 11 ❤️**
-
-`Explore • Troubleshoot • Learn • Repeat`
-
-</div>
-
-
----
-
-## 🚀 What I Work With
+## 🛠️ Tech Stack
 
 <table>
 <tr>
-<td valign="top" width="33%">
+<td width="170"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=py,java,cpp,js,html,css&theme=dark" alt="Python, Java, C++, JavaScript, HTML, CSS" /></td>
+</tr>
+<tr>
+<td><b>Data &amp; Analytics</b></td>
+<td><img src="https://skillicons.dev/icons?i=mysql,powerbi,pandas,numpy&theme=dark" alt="MySQL, Power BI, Pandas, NumPy" /></td>
+</tr>
+<tr>
+<td><b>Web</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,vite,tailwind,fastapi&theme=dark" alt="React, Vite, Tailwind CSS, FastAPI" /></td>
+</tr>
+<tr>
+<td><b>Systems &amp; Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,nginx,docker,aws,git,github,vscode,postman,latex&theme=dark" alt="Linux, Ubuntu, Windows, NGINX, Docker, AWS, Git, GitHub, VS Code, Postman, LaTeX" /></td>
+</tr>
+</table>
 
-### 💻 Programming
+<sub>Also working with: **DAX · Power Query · Excel · Streamlit · Hugging Face Transformers · scikit-learn · JDBC · SciPy**</sub>
 
-* Python
-* Java
-* SQL
-* JavaScript
-* HTML5
-* CSS3
+<br/>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[📧 ProMail](https://github.com/Aravindhdit/ProMail-Enhancing-Email-Composition-)**<br/>
+AI-powered professional email composer built on a Hugging Face FLAN-T5 model with a Streamlit interface.<br/>
+<sub>`Python` `Streamlit` `Transformers`</sub>
 
 </td>
+<td width="50%" valign="top">
 
-<td valign="top" width="33%">
-
-### 📊 Data & Analytics
-
-* Power BI
-* MySQL
-* SQL Analysis
-* Data Cleaning
-* Data Visualization
-* Dashboard Development
-* DAX Basics
-* Power Query
+**[🛠️ Smart Field Service Management System](https://github.com/Aravindhdit/Smart-Field-Service-Management-System)**<br/>
+Web app for service bookings and technician task management, with role-based dashboards.<br/>
+<sub>`Java` `Web` `Role-based access`</sub>
 
 </td>
+</tr>
+<tr>
+<td valign="top">
 
-<td valign="top" width="33%">
+**[🎬 KDM Cinema Simulator](https://github.com/Aravindhdit/Key-Delivery-a-KDM-Cinema-Simulator)**<br/>
+Browser-only simulator of how digital cinema films are locked and unlocked, using encryption and signed KDM XML.<br/>
+<sub>`HTML` `CSS` `JavaScript`</sub>
 
-### 🖥️ IT & Systems
+</td>
+<td valign="top">
 
-* Windows 10 / 11
-* Ubuntu Linux
-* Hardware & Software Troubleshooting
-* OS Installation
-* NGINX
-* Hyper-V
-* Networking Fundamentals
-* IP / DNS / LAN / Wi-Fi
+**[📱 Scan Me Daily](https://github.com/Aravindhdit/Scan_Me_Daily)**<br/>
+Daily activity tracker that generates and scans QR codes and exports your progress as CSV or JSON.<br/>
+<sub>`JavaScript` `QR codes` `CSV / JSON`</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[🚆 Railway Reservation System](https://github.com/Aravindhdit/RailwayReservationSystem)**<br/>
+Ticket reservation system written in core Java only, using OOP, file handling and multithreading.<br/>
+<sub>`Java` `OOP` `Multithreading`</sub>
+
+</td>
+<td valign="top">
+
+**[👥 Employee Management System](https://github.com/Aravindhdit/Employee-Management-System)**<br/>
+Console-based employee management app backed by a MySQL database through JDBC.<br/>
+<sub>`Java` `JDBC` `MySQL`</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[📊 Power BI Analytics Dashboard](https://github.com/Aravindhdit/ProThemePowerBI)**<br/>
+Analytics dashboard with data shaped in Power Query and measures written in DAX.<br/>
+<sub>`Power BI` `DAX` `Power Query`</sub>
+
+</td>
+<td valign="top">
+
+**[🎵 Music Store SQL Analysis](https://github.com/Aravindhdit/MusicStoreSQL)**<br/>
+Business questions about a music store answered with MySQL queries, joins and aggregations.<br/>
+<sub>`SQL` `MySQL`</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[🍎 Apple Products Data Analysis](https://github.com/Aravindhdit/AppleProductsPythonProject)**<br/>
+Exploratory analysis of Apple product data in a Jupyter notebook.<br/>
+<sub>`Python` `Pandas` `Jupyter`</sub>
+
+</td>
+<td valign="top">
+
+**[♻️ GreenBin](https://github.com/Aravindhdit/GreenBin-Smart-Waste-Collection-Platform)**<br/>
+Responsive web platform for scheduling recycling pickups and tracking reward points.<br/>
+<sub>`JavaScript` `HTML` `CSS`</sub>
 
 </td>
 </tr>
 </table>
 
----
+<details>
+<summary><b>📂 More projects</b></summary>
+<br/>
 
-## 🛠️ Technologies & Tools
+| Project | What it does | Stack |
+|---|---|---|
+| [WiFi Detector](https://github.com/Aravindhdit/WiFi-Detector) | Detects your Wi-Fi version and recommends router upgrades | `Java` |
+| [Algorithm Playground](https://github.com/Aravindhdit/algorithm-playground) | Clean, documented implementations of classic algorithms | `Java` |
+| [Java URL Shortener](https://github.com/Aravindhdit/java-url-shortener) | Bitly-style simulator that issues short codes for long URLs | `Java` |
+| [Restaurant Billing System](https://github.com/Aravindhdit/RESTAURANT-BILLING-SYSTEM) | Billing features of a modern restaurant system | `Java` |
+| [Portfolio Website](https://github.com/Aravindhdit/Aravindh-Portfolio) | My personal site with skills, projects and resume | `TypeScript` |
+
+</details>
+
+<br/>
+
+## 📈 GitHub Stats
 
 <div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql" />
-
-### Development
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
-
-### Systems & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=windows,ubuntu,linux,docker,nginx" />
-
-### Data & Productivity
-
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" />
-
-</div>
-
----
-
-# 🌟 Featured Projects
-
-## 🐍 Apple Products Data Analysis
-
-<a href="https://github.com/Aravindhdit/AppleProductsPythonProject">
-<img src="https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github" />
-</a>
-
-A Python-based data analysis project focused on exploring and understanding **Apple product data** through data manipulation and analytical techniques.
-
-**Highlights**
-
-* Python-based data analysis
-* Data cleaning and exploration
-* Product-level analysis
-* Practical analytical workflow
-
-**Tech:** `Python` `Pandas` `Data Analysis`
-
----
-
-## 🗄️ Music Store SQL Analysis
-
-<a href="https://github.com/Aravindhdit/MusicStoreSQL">
-<img src="https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github" />
-</a>
-
-SQL analysis project built around a digital music store database to answer business-oriented questions using structured queries.
-
-**Highlights**
-
-* Complex SQL queries
-* JOIN operations
-* Aggregations
-* Filtering and grouping
-* Business data analysis
-* Relational database concepts
-
-**Tech:** `SQL` `MySQL` `Database Analysis`
-
----
-
-## 📊 Power BI Analytics Dashboard
-
-<a href="https://github.com/Aravindhdit/ProThemePowerBI">
-<img src="https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github" />
-</a>
-
-Interactive **Power BI dashboard** designed to transform raw data into meaningful business insights through KPIs and visualizations.
-
-**Highlights**
-
-* Interactive dashboards
-* KPI development
-* Data visualization
-* Power Query
-* Data modeling
-* Business insights
-* DAX calculations
-
-**Tech:** `Power BI` `DAX` `Power Query` `Data Visualization`
-
----
-
-## ✉️ ProMail — AI Powered Email Generator
-
-An AI-powered professional email composition application designed to generate emails based on the user's **tone, intent, context, and key points**.
-
-**Highlights**
-
-* Context-aware email generation
-* Multiple tone support
-* Interactive Streamlit interface
-* Transformer-based NLP model
-* Professional email generation
-
-**Tech:** `Python` `Streamlit` `Hugging Face Transformers` `FLAN-T5`
-
----
-
-## 🎬 YouTube Video & Playlist Downloader
-
-A desktop application developed using **JavaFX** for downloading YouTube videos and playlists with selectable quality and download progress tracking.
-
-**Highlights**
-
-* Video and playlist support
-* Multiple quality selection
-* Download progress tracking
-* Modern dark-mode desktop interface
-* Local processing
-
-**Tech:** `Java` `JavaFX` `Maven` `yt-dlp` `FFmpeg`
-
----
-
-## 🚆 Railway Reservation System
-
-A Java-based railway reservation application created to demonstrate real-world concepts such as seat booking, waiting lists, cancellation, ticket management, and persistent storage.
-
-**Highlights**
-
-* Seat reservation
-* Waiting list management
-* Ticket cancellation
-* PNR search
-* File-based storage
-* Thread-safe operations
-
-**Tech:** `Java` `OOP` `File Handling` `Multithreading`
-
----
-
-## 📱 Daily Career Progress Tracker
-
-A browser-based productivity system designed to track daily learning activities using **QR codes**.
-
-The application records skills learned, course duration, study hours, practical activities, and daily progress using local browser storage.
-
-**Highlights**
-
-* QR code generation
-* Separate QR scanner
-* Daily skill tracking
-* Study-duration tracking
-* Activity history
-* LocalStorage-based architecture
-* No cloud database required
-
-**Tech:** `HTML` `CSS` `JavaScript` `QR Code`
-
----
-
-# 💡 Areas I'm Interested In
-
-```text
-📊 Data Analytics
-🐍 Python Development
-🗄️ SQL & Database Analysis
-🖥️ IT Support & System Administration
-🌐 Frontend Development
-🐧 Linux & Operating Systems
-🌐 Networking Fundamentals
-☁️ Infrastructure & Cloud Technologies
-```
-
----
-
-# 🖥️ IT Support Knowledge
-
-I also enjoy working with systems and troubleshooting real-world computer issues.
-
-```text
-✓ Windows 10 / Windows 11
-✓ Ubuntu Linux
-✓ Operating System Installation
-✓ Boot & GRUB Troubleshooting
-✓ Software Installation & Configuration
-✓ Hardware Troubleshooting
-✓ IP, DNS, Wi-Fi & LAN Fundamentals
-✓ Microsoft 365 Basics
-✓ NGINX Web Server
-✓ Hyper-V Virtualization
-✓ Docker Fundamentals
-✓ Local Web Hosting
-✓ System Configuration
-```
-
----
-
-# 📚 Currently Improving
-
-I'm continuously strengthening my skills in:
-
-* Advanced SQL
-* Python for Data Analytics
-* Power BI & Dashboard Development
-* Docker & Containerization
-* Linux Administration
-* Networking
-* IT Support Troubleshooting
-* Backend & Web Technologies
-
----
-
-# 📫 Let's Connect
-
-I'm currently open to **entry-level opportunities, internships, and fresher roles** where I can apply my technical knowledge while continuing to learn and grow.
-
-<div align="center">
-
-### 🤝 Open to Opportunities
-
-**Data Analyst • IT Support Engineer • Python Developer • Technical Support • Junior Software / IT Roles**
-
-<br>
-
-<a href="mailto:daravindh2005@gmail.com">
-<img src="https://img.shields.io/badge/Email-daravindh2005%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br><br>
-
-<a href="https://linkedin.com/in/aravindhd7/">
-<img src="https://img.shields.io/badge/LinkedIn-Aravindh%20D.-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br><br>
 
 <a href="https://github.com/Aravindhdit">
-<img src="https://img.shields.io/badge/GitHub-Aravindhdit-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Aravindhdit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Aravindhdit&show_icons=true&theme=default&hide_border=true&title_color=0369a1" />
+    <img alt="Aravindh's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Aravindhdit&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  </picture>
+</a>
+<a href="https://github.com/Aravindhdit?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindhdit&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindhdit&layout=compact&theme=default&hide_border=true&title_color=0369a1" />
+    <img alt="Aravindh's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindhdit&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+  </picture>
 </a>
 
 </div>
 
----
+<br/>
+
+## 🎯 Right Now
+
+| 🔭 Building | 🌱 Learning | 🎯 Goal |
+|---|---|---|
+| Portfolio projects in Java, Python and web, each with a clean README | Advanced SQL, Python for analytics, Docker, Linux administration, AWS basics | My first full-time role in IT, then growing into data and backend work |
+
+<br/>
+
+## 🤝 Let's Connect
 
 <div align="center">
 
-### 💻 Learn • Build • Troubleshoot • Improve • Repeat
+I reply fastest on **LinkedIn** or **email**. Hiring managers and recruiters are very welcome.
 
-⭐ **Thanks for visiting my GitHub profile!**
+<br/>
+
+<a href="https://linkedin.com/in/aravindhd7"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="mailto:aravindh7.me@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+<a href="https://aravindhdit.github.io/Aravindh-Portfolio"><img src="https://img.shields.io/badge/View%20Portfolio-0f172a?style=for-the-badge&logo=githubpages&logoColor=38bdf8" alt="View portfolio" /></a>
+
+<br/><br/>
+
+<sub>⭐ If you liked any of my projects, a star on the repo means a lot.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" alt="" width="100%" />
 
 </div>
