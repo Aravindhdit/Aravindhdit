@@ -168,30 +168,6 @@ Responsive web platform for scheduling recycling pickups and tracking reward poi
 
 </details>
 
-<br/>
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<a href="https://github.com/Aravindhdit">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Aravindhdit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Aravindhdit&show_icons=true&theme=default&hide_border=true&title_color=0369a1" />
-    <img alt="Aravindh's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Aravindhdit&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-  </picture>
-</a>
-<a href="https://github.com/Aravindhdit?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindhdit&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindhdit&layout=compact&theme=default&hide_border=true&title_color=0369a1" />
-    <img alt="Aravindh's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindhdit&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-  </picture>
-</a>
-
-</div>
-
-<br/>
 
 ## 🎯 Right Now
 
